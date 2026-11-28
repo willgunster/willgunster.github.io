@@ -78,14 +78,6 @@ h1 .last{display:block;font-weight:700}
 @media(max-width:820px){.bio{margin:0;padding:20px 0 0;border-left:0;border-top:1px solid var(--line)}}
 .bio dt{font-size:.76rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:2px;white-space:nowrap}
 .bio dd{margin:0;font-weight:500;color:var(--ink);font-size:.97rem;line-height:1.45}
-.statbox{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel)}
-.statbox .bar{background:var(--navy);color:var(--bar-ink);text-align:center;font-size:.8rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:7px 12px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.stat{padding:14px 18px 16px;text-align:center}
-.stat + .stat{border-left:1px solid var(--line)}
-.stat .num{font-family:var(--display);font-weight:700;font-size:2.55rem;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
-.stat .lab{margin-top:7px;font-size:.84rem;line-height:1.4;color:var(--muted);text-wrap:balance}
-@media(max-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
 .tabs{display:flex;flex-wrap:wrap;gap:0 30px;margin-top:22px}
 .tabs a{display:block;padding:12px 0 11px;font-size:.98rem;color:var(--text);border-bottom:3px solid transparent}
 .tabs a:hover{color:var(--ink);text-decoration:none;border-bottom-color:var(--line2)}
@@ -338,19 +330,10 @@ footer.site strong{color:var(--ink);font-weight:600}
       <dt>Experience</dt><dd><span class="nw">Syracuse Women’s Basketball</span> · <span class="nw">Big League Advantage</span></dd>
     </dl>
   </div>
-  <div class="statbox" role="group" aria-labelledby="glance-h">
-    <div class="bar" id="glance-h">Portfolio at a glance</div>
-    <div class="stats">
-      <div class="stat"><div class="num">5</div><div class="lab">Research papers from 2026, each revised after an October data check</div></div>
-      <div class="stat"><div class="num">60 / 60</div><div class="lab">Official NBA Cup group placements reproduced by the simulator, <span class="nw">2023–25</span></div></div>
-      <div class="stat"><div class="num">1,073</div><div class="lab">Drafted players in the top-10 pick study, 2008–25</div></div>
-      <div class="stat"><div class="num">13,508</div><div class="lab">NBA games of play-by-play in the late-game shooting study</div></div>
-    </div>
-  </div>
   <nav class="tabs" aria-label="Page sections">
-    <a class="primary" href="#research">Read the research</a>
+    <a class="primary" href="#deck">Trade deadline deck</a>
+    <a href="#research">Read the research</a>
     <a href="#reports">Practice reports</a>
-    <a href="#deck">Trade deadline deck</a>
     <a href="#experience">Experience</a>
     <a href="#skills">Skills and coursework</a>
     <a href="https://www.linkedin.com/in/william-gunster/" target="_blank" rel="me noopener">LinkedIn ↗</a>
@@ -360,6 +343,21 @@ footer.site strong{color:var(--ink);font-weight:600}
 
 <div class="wrap">
 <main>
+
+<section id="deck" aria-labelledby="deck-h">
+  <div class="sec-head"><h2 id="deck-h">Trade deadline presentation</h2><p>ASU NBA Trade Deadline Competition, Phoenix, <span class="nw">November 20–21, 2026</span>.</p></div>
+  <article class="card deck">
+    <a class="shot" href="gunster-ntdc-timberwolves-deck.pdf" target="_blank" rel="noopener"><img src="ntdc-deck-cover.webp" width="1280" height="720" loading="lazy" alt="Slide from the deck headed Goals #2 and #3: Minnesota sends Donte DiVincenzo ($12.5M) and receives Tre Jones ($8.0M)."></a>
+    <div class="main">
+      <div class="kicker">Minnesota Timberwolves · 14 slides</div>
+      <h3><a href="gunster-ntdc-timberwolves-deck.pdf" target="_blank" rel="noopener">Minnesota Timberwolves: NBA Trade Deadline</a></h3>
+      <p>Syracuse Team #1 (Gio Grippe, Ayden Hagemann and me) ran the Timberwolves front office. Minnesota was over the first apron. It had no tradable picks. Our three goals were to move Rudy Gobert only if a deal brought back a starting-caliber stop-gap center, to shed expiring contracts and cut the tax bill, and to find cheap depth at guard or wing.</p>
+      <div class="finding"><b>Result:</b> we traded Donte DiVincenzo to Portland for Tre Jones. The trade saved $4.5 million and cut the tax bill by more than $10 million. We presented to NBA executives and placed <b>11th of 29 teams</b>.</div>
+      <div class="tags"><span class="tag">CBA trade rules</span><span class="tag">Cap and tax planning</span><span class="tag">Team of three</span></div>
+      <footer><a class="read-link" href="gunster-ntdc-timberwolves-deck.pdf" target="_blank" rel="noopener">Open the deck (PDF) →<span class="vh"> Minnesota Timberwolves: NBA Trade Deadline</span></a><span class="note">14 slides</span></footer>
+    </div>
+  </article>
+</section>
 
 <section id="research" aria-labelledby="research-h">
   <div class="sec-head"><h2 id="research-h">Featured research</h2><p>Every card links to the full paper. Each paper states its data, the test it used and its limits.</p></div>
@@ -453,21 +451,6 @@ footer.site strong{color:var(--ink);font-weight:600}
       </figcaption>
     </figure>
   </div>
-</section>
-
-<section id="deck" aria-labelledby="deck-h">
-  <div class="sec-head"><h2 id="deck-h">Trade deadline presentation</h2><p>ASU NBA Trade Deadline Competition, Phoenix, <span class="nw">November 20–21, 2026</span>.</p></div>
-  <article class="card deck">
-    <a class="shot" href="gunster-ntdc-timberwolves-deck.pdf" target="_blank" rel="noopener"><img src="ntdc-deck-cover.webp" width="1280" height="720" loading="lazy" alt="Slide from the deck headed Goals #2 and #3: Minnesota sends Donte DiVincenzo ($12.5M) and receives Tre Jones ($8.0M)."></a>
-    <div class="main">
-      <div class="kicker">Minnesota Timberwolves · 14 slides</div>
-      <h3><a href="gunster-ntdc-timberwolves-deck.pdf" target="_blank" rel="noopener">Minnesota Timberwolves: NBA Trade Deadline</a></h3>
-      <p>Syracuse Team #1 (Gio Grippe, Ayden Hagemann and me) ran the Timberwolves front office. Minnesota was over the first apron. It had no tradable picks. Our three goals were to move Rudy Gobert only if a deal brought back a starting-caliber stop-gap center, to shed expiring contracts and cut the tax bill, and to find cheap depth at guard or wing.</p>
-      <div class="finding"><b>Result:</b> we traded Donte DiVincenzo to Portland for Tre Jones. The trade saved $4.5 million and cut the tax bill by more than $10 million. We presented to NBA executives and placed <b>11th of 29 teams</b>.</div>
-      <div class="tags"><span class="tag">CBA trade rules</span><span class="tag">Cap and tax planning</span><span class="tag">Team of three</span></div>
-      <footer><a class="read-link" href="gunster-ntdc-timberwolves-deck.pdf" target="_blank" rel="noopener">Open the deck (PDF) →<span class="vh"> Minnesota Timberwolves: NBA Trade Deadline</span></a><span class="note">14 slides</span></footer>
-    </div>
-  </article>
 </section>
 
 <section id="experience" aria-labelledby="experience-h">
